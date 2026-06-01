@@ -1,120 +1,124 @@
 {
-  "is_paid": false,
   "metadata": {
-    "title": "Modern Ajans Pro",
-    "description": "Profesyonel dijital çözümler."
+    "title": "izmirwebstore | Otonom Satış Teknolojileri",
+    "description": "Google Maps üzerinden müşterinizi bulan, Yapay Zeka ile iletişime geçen ve randevunuzu alan otonom satış ordusu. 7/24 operasyonel kalırken, maliyet verimliliği sağlar.",
+    "site_url": "https://izmirwebstore"
   },
   "theme": {
     "colors": {
-      "primary": "#2563eb",
-      "secondary": "#1e40af",
-      "background": "#0f172a",
-      "text": "#f8fafc"
+      "primary": "#00d1ff",
+      "secondary": "#7b61ff",
+      "background": "#050505",
+      "text": "#e0e0e0"
     },
     "fonts": {
-      "heading": "Montserrat",
+      "heading": "Inter",
       "body": "Inter"
     },
     "style": "modern"
   },
   "images": {
-    "hero_keyword": "modern office architecture glass",
-    "about_keyword": "team meeting creative",
+    "hero_keyword": "tech",
+    "about_keyword": "tech",
     "feature_keywords": [
-      "code",
-      "design",
-      "rocket"
+      "software",
+      "automation",
+      "intelligence"
     ]
   },
   "content": {
     "hero": {
-      "headline": "Geleceği Şekillendiriyoruz",
-      "subheadline": "İşletmeniz için en modern teknolojileri kullanarak dijital dünyada fark yaratın.",
-      "ctaButtonText": "Hemen Başlayın"
+      "headline": "Satış Ekibinize Nükleer Silah Verin",
+      "subheadline": "Google Maps üzerinden müşterileri bulan ve AI ile randevu alan otonom satış ordusuyla tanışın.",
+      "ctaButtonText": "Hemen Başlatın",
+      "badge_text": "7/24 Aktif Yapay Zeka Operasyonu"
     },
     "about": {
-      "title": "Biz Kimiz?",
-      "description": "2010 yılından beri sektörde öncü çözümler üretiyoruz. Müşteri memnuniyeti odaklı yaklaşımımızla markanızı zirveye taşıyoruz.",
+      "title": "Geleceğin Satış Gücü",
+      "description": "İzmirwebstore olarak geleneksel satış yöntemlerini yapay zeka ile baştan tanımlıyoruz. Google Maps verilerini kullanarak potansiyel müşterilerinizi tespit eden ve onlarla otonom olarak iletişime geçen sistemlerimizle işletmenize nükleer bir güç katıyoruz. 7/24 çalışan dijital ordunuzla randevularınızı otomatikleştirin.",
       "stats": [
         {
-          "label": "Tamamlanan Proje",
-          "value": "500+"
+          "value": "10k+",
+          "label": "Otomatik Randevu"
         },
         {
-          "label": "Mutlu Müşteri",
-          "value": "150+"
+          "value": "24/7",
+          "label": "Aktif Çalışma"
         },
         {
-          "label": "Yıllık Deneyim",
-          "value": "12"
+          "value": "90%",
+          "label": "Maliyet Tasarrufu"
         }
       ]
     },
     "services": [
       {
-        "title": "Web Tasarım",
-        "description": "Mobil uyumlu, hızlı ve modern web siteleri.",
-        "icon": "💻"
-      },
-      {
-        "title": "SEO Optimizasyonu",
-        "description": "Google'da ilk sıralarda yerinizi alın.",
+        "title": "Otonom Satış Botları",
+        "description": "Yapay zeka botlarımız hedef kitlenize doğrudan ulaşır ve satış süreçlerinizi yönetir.",
         "icon": "🚀"
       },
       {
-        "title": "Sosyal Medya",
-        "description": "Markanızın sesini dünyaya duyurun.",
-        "icon": "📱"
-      }
-    ],
-    "testimonials": [
-      {
-        "name": "Ahmet Yılmaz",
-        "role": "CEO, Tech Corp",
-        "comment": "Harika bir ekip, işlerini zamanında ve mükemmel yapıyorlar."
+        "title": "Özel Web Yazılımları",
+        "description": "İşletmenizin ihtiyaçlarına özel, yüksek dönüşüm odaklı teknolojik altyapılar geliştiriyoruz.",
+        "icon": "💎"
       },
       {
-        "name": "Ayşe Demir",
-        "role": "Pazarlama Müdürü",
-        "comment": "Satışlarımız %200 arttı. Kesinlikle tavsiye ediyorum."
+        "title": "Akıllı Randevu Sistemleri",
+        "description": "Müşterilerinizle iletişime geçen yapay zeka, takviminizi otomatik olarak doldurur.",
+        "icon": "⚡"
       }
     ],
     "process": [
       {
         "step": "01",
-        "title": "Keşif ve Analiz",
-        "description": "İhtiyaçlarınızı dinliyor, hedeflerinizi belirliyoruz."
+        "title": "Veri Analizi",
+        "description": "Google Maps üzerinden sektörünüze uygun en doğru müşteri datalarını saniyeler içinde tarıyoruz."
       },
       {
         "step": "02",
-        "title": "Tasarım ve Planlama",
-        "description": "Modern ve kullanıcı dostu tasarımlar oluşturuyoruz."
+        "title": "AI Entegrasyonu",
+        "description": "Belirlenen potansiyel müşterilere özel yapay zeka iletişim senaryolarını devreye alıyoruz."
       },
       {
         "step": "03",
-        "title": "Geliştirme ve Teslimat",
-        "description": "Kodlama ve testleri tamamlayıp projenizi teslim ediyoruz."
+        "title": "Otonom Randevu",
+        "description": "Sistemimiz görüşmeleri gerçekleştirir ve sadece kesinleşmiş randevuları size teslim eder."
       }
     ],
     "faq": [
       {
-        "question": "Proje teslim süresi ne kadar?",
-        "answer": "Projenin kapsamına göre 2-6 hafta arasında değişmektedir."
+        "question": "Sistem nasıl müşteri buluyor?",
+        "answer": "Gelişmiş algoritmalarımız Google Maps üzerindeki işletme verilerini analiz ederek en güncel datayı çeker."
       },
       {
-        "question": "Ödeme koşulları nelerdir?",
-        "answer": "%50 peşin, %50 teslimat sonrası ödeme planı sunuyoruz."
+        "question": "Yapay zeka nasıl konuşuyor?",
+        "answer": "Doğal dil işleme (NLP) teknolojisi sayesinde müşterilerinizle gerçek bir insan gibi akıcı iletişim kurar."
       },
       {
-        "question": "Destek hizmeti veriyor musunuz?",
-        "answer": "Evet, teslim sonrası 6 ay ücretsiz teknik destek sağlıyoruz."
+        "question": "Maliyetler nasıl düşüyor?",
+        "answer": "Geleneksel çağrı merkezleri veya satış ekiplerinin aksine, AI botlar kesintisiz ve hatasız çalışarak genel giderleri minimize eder."
+      }
+    ],
+    "testimonials": [
+      {
+        "name": "Selçuk Yılmaz",
+        "role": "Teknoloji Direktörü",
+        "comment": "Satış süreçlerimizdeki verimlilik bu sistem sayesinde tam üç katına çıktı, inanılmaz bir teknoloji."
+      },
+      {
+        "name": "Merve Koray",
+        "role": "İşletme Sahibi",
+        "comment": "Artık randevu almak için vakit harcamıyoruz, izmirwebstore bizim yerimize her şeyi otonom hallediyor."
       }
     ],
     "contact": {
-      "address": "Levent, Büyükdere Cd. No:1, İstanbul",
-      "phone": "+90 555 123 45 67",
-      "email": "info@modernajans.com",
-      "map_query": "Istanbul"
+      "address": "İzmir Teknoloji Geliştirme Bölgesi, İzmir",
+      "phone": "+905541103132",
+      "email": "cankavlak@gmail.com",
+      "map_query": "izmir, Türkiye",
+      "whatsapp": "05541103132",
+      "instagram": "https://instagram.com/izmirwebstore",
+      "linkedin": "https://linkedin.com/company/izmirwebstore"
     }
   }
 }
